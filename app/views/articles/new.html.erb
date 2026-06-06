@@ -1,0 +1,19 @@
+<h1>New Article</h1>
+
+<%= form_with model: @article do |form| %>
+  <div>
+    <%= form.label :title, "Title:" %><br>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :content, "Content:" %><br>
+    <%= form.text_area :content %>
+  </div>
+
+  <div>
+    <%= form.submit "Create Article" %>
+  </div>
+<% end %>
+
+<%= link_to "Cancel", articles_path %>
